@@ -21,3 +21,9 @@ variable "alert_email" {
   type        = string
   default     = ""
 }
+
+variable "enable_guardduty" {
+  description = "Enable GuardDuty when the AWS account supports advanced security services"
+  type        = bool
+  default     = false
+}

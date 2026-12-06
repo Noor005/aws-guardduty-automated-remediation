@@ -5,7 +5,7 @@ output "lambda_function_name" {
 
 output "guardduty_detector_id" {
   description = "ID of the GuardDuty detector."
-  value       = aws_guardduty_detector.main.id
+  value       = try(aws_guardduty_detector.main[0].id, null)
 }
 
 output "eventbridge_rule_name" {

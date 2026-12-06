@@ -105,3 +105,10 @@ GuardDuty, CloudTrail log storage, SNS, Lambda, and other AWS services may gener
 
 ```bash
 terraform -chdir=terraform destroy
+```
+
+## AWS account compatibility
+
+GuardDuty creation is disabled by default so the project can be validated on AWS Free account plans that do not support GuardDuty. The included sample event and automated tests demonstrate the remediation workflow without changing AWS resources.
+
+On an account with advanced AWS features, GuardDuty can be included by setting `enable_guardduty = true` after reviewing service costs. The Lambda function remains in safe dry-run mode by default.
