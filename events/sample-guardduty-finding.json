@@ -1,0 +1,21 @@
+{
+  "version": "0",
+  "id": "portfolio-demo-finding",
+  "detail-type": "GuardDuty Finding",
+  "source": "aws.guardduty",
+  "account": "111122223333",
+  "time": "2026-12-06T18:00:00Z",
+  "region": "us-east-2",
+  "detail": {
+    "severity": 8.7,
+    "type": "UnauthorizedAccess:EC2/MaliciousIPCaller.Custom",
+    "title": "EC2 instance communicated with a suspicious IP address",
+    "resource": {
+      "resourceType": "Instance",
+      "instanceDetails": {
+        "instanceId": "i-0123456789abcdef0",
+        "instanceType": "t3.micro"
+      }
+    }
+  }
+}
